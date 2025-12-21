@@ -16,7 +16,7 @@ public class SpringbootjdbcApplication {
 
         Student s1 = context.getBean(Student.class);
         s1.setName("Navin");
-        s1.setAge(35);
+        s1.setRollNo(104);
         s1.setMarks(78);
 
         StudentService service =  context.getBean(StudentService.class);

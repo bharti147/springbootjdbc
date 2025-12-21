@@ -1,13 +1,11 @@
 package com.sb.springbootjdbc.model;
-
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
-
 @Component
 @Scope("prototype")
 public class Student {
     private String name;
-    private int age;
+    private int rollNo;
     private int marks;
 
     public String getName() {
@@ -18,12 +16,12 @@ public class Student {
         this.name = name;
     }
 
-    public int getAge() {
-        return age;
+    public int getRollNo() {
+        return rollNo;
     }
 
-    public void setAge(int age) {
-        this.age = age;
+    public void setRollNo(int rollNo) {
+        this.rollNo = rollNo;
     }
 
     public int getMarks() {
@@ -34,11 +32,11 @@ public class Student {
         this.marks = marks;
     }
 
-    @java.lang.Override
-    public java.lang.String toString() {
-        return "student{" +
+    @Override
+    public String toString() {
+        return "Student{" +
                 "name='" + name + '\'' +
-                ", age=" + age +
+                ", rollNo=" + rollNo +
                 ", marks=" + marks +
                 '}';
     }
